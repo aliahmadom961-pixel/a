@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>علي وغزو الفراخ - نسخة الوحوش</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="ui">
+    <div>🚀 ليفل: <span id="cur-lvl">1</span></div>
+    <div>❤️: <span id="cur-lives">❤️❤️❤️</span></div>
+    <div>💰: <span id="cur-coins">0</span></div>
+</div>
+
+<div id="overlay-main" class="overlay">
+    <div class="menu-card">
+        <h1 id="title-text">غزو الفراخ</h1>
+        <p>عملاتك: <span id="wallet">0</span> 💰</p>
+        <button class="buy-btn" onclick="showShop()">🛒 المتجر الملكي</button>
+        <div class="levels-grid" id="grid"></div>
+    </div>
+</div>
+
+<div id="overlay-shop" class="overlay hidden">
+    <div class="menu-card">
+        <h2 style="color:#ffcc00;">تطوير الصاروخ</h2>
+        <div id="shop-list"></div>
+        <button class="buy-btn" style="background:#444; color:white;" onclick="hideShop()">رجوع</button>
+    </div>
+</div>
+
+<div id="controls" class="hidden">
+    <div class="joystick">
+        <div></div><div class="ctrl-btn" ontouchstart="keys.up=true" ontouchend="keys.up=false">↑</div><div></div>
+        <div class="ctrl-btn" ontouchstart="keys.left=true" ontouchend="keys.left=false">←</div>
+        <div class="ctrl-btn" ontouchstart="keys.down=true" ontouchend="keys.down=false">↓</div>
+        <div class="ctrl-btn" ontouchstart="keys.right=true" ontouchend="keys.right=false">→</div>
+    </div>
+    <div id="fire-btn" ontouchstart="keys.space=true" ontouchend="keys.space=false">إطلاق</div>
+</div>
+
+<canvas id="game"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
